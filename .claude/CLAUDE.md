@@ -1,0 +1,78 @@
+# spokojny-najem.pl — ustalenia
+
+Strona usługi „Spokojny Najem": dobór i montaż czujek dymu i czadu w mieszkaniach na wynajem, z protokołem. Warszawa i Karkonosze. Statyczny HTML, GitHub Pages publikuje gałąź `main`.
+
+**Repozytorium jest publiczne.** Nie zapisuj tu marż, kosztów, podatków, analizy konkurencji, danych klientów ani prywatnych adresów e-mail. Pełna lista zadań z takimi uwagami leży poza repo, w folderze nadrzędnym (`POPRAWKI-STRON.md`).
+
+## Jak pracujemy
+
+- Nowe ustalenia z właścicielem dopisuj do tego pliku, z datą, w tym samym commicie co zmiana na stronie.
+- Zmiany rób na gałęzi `poprawki-2026-12`, jedno zadanie = jeden commit. Do `main` scalaj dopiero na wyraźne polecenie właściciela: to od razu zmienia żywą stronę.
+- Przed pracą zrób `git fetch` i porównaj stan z GitHubem, bo lokalna kopia bywa starsza.
+- Przy publikacji podbij „Wersja strony: RRRR.MM.DD" w stopce obu stron i `lastmod` w `sitemap.xml`.
+- Cena na `index.html` jest w opisie `description`, w `og:description`, w danych `LocalBusiness` (dwa miejsca) i w cenniku. Jest też na obrazku `og-image.png`, a poza repo w ogłoszeniu OLX.
+- Dane `FAQPage` na podstronie o ustawie muszą być słowo w słowo takie jak widoczne pytania i odpowiedzi.
+- Pliki HTML mają kodowanie UTF-8 i końce linii CRLF.
+- `checklista.pdf` powstaje z `.claude/checklista.html`: Chrome headless z `--no-pdf-header-footer --print-to-pdf=<nowa nazwa>`. Skopiuj wynik dopiero, gdy plik kończy się na `%%EOF`, bo Chrome kończy polecenie wcześniej.
+
+## Zasady treści
+
+- Nie obiecuj „zgodności z ustawą", „gwarancji zgodności", „legalnego najmu" ani „certyfikatu". Wolno pisać: „pomaga spełnić obowiązek wyposażenia lokalu w czujki", „czujka zgodna z normą PN-EN 14604".
+- Zastrzeżenie zostaje widoczne w tym brzmieniu: „Protokół montażu nie jest opinią osoby uprawnionej do wykonywania czynności z zakresu ochrony przeciwpożarowej, o której mówi ustawa o usługach hotelarskich, ani poradą prawną."
+- Żadnych zmyślonych faktów, opinii, liczb klientów, logotypów ani zdjęć ze stocka udających realizacje. Gdy czegoś brakuje: `TODO(właściciel): <pytanie>`.
+- Nie zmieniaj cen, zasad ani treści prawnych bez decyzji właściciela i niczego z nich nie usuwaj.
+- Treści prawne tylko po sprawdzeniu w tekście aktu. Gdy akt mówi co innego niż zadanie, wygrywa akt.
+- Bez nowych zewnętrznych skryptów, trackerów i fontów z CDN.
+- Prosty polski, bez żargonu.
+
+## Sprawdzone przepisy
+
+Tekst ustawy z 19 listopada 2026 r.: https://api.sejm.gov.pl/sejm/term10/processes/2865/attachment/2865_u.pdf. Prezydent podpisał ją 11 grudnia 2026 r. Na 26 grudnia nie ma jej w Dzienniku Ustaw (sprawdzone do poz. 1769).
+
+- **Wejście w życie:** 14 dni od ogłoszenia. Zakazy wspólnot i spółdzielni oraz strefy gmin od 1 stycznia 2028 r. (art. 8).
+- **Dotychczasowe wpisy:** gmina dostosowuje je w 4 miesiące. W tym samym terminie prowadzący najem składa projekt regulaminu (art. 6 ust. 1–2).
+- **Oświadczenie i opinia:** budynki oddane do użytkowania przed wejściem ustawy w życie, lokal w ewidencji albo zgłoszony do 1 stycznia 2029 r.: termin 1 stycznia 2030 r. (art. 6 ust. 3–4).
+- **Kto wydaje opinię:** osoba z art. 4 ust. 2a ustawy o ochronie przeciwpożarowej, m.in. inżynier pożarnictwa. Ustawa nie mówi o rzeczoznawcy, a uprawnienia inspektora to inny przepis (ust. 2b).
+- **Gaśnica:** ustawa wymienia ją tylko jako jeden z warunków czasowego odstępstwa od limitów liczby lokali i miejsc (art. 6 ust. 5). Nie pisz, że wymaga jej w każdym lokalu.
+- **Czujka dymu:** § 28a rozporządzenia MSWiA (zmiana: Dz.U. 2024 poz. 1716). Lokale z usługami hotelarskimi od 30 czerwca 2026 r., mieszkania użytkowane już 23 grudnia 2024 r. od 1 stycznia 2030 r. Mieszkań użytkowanych później odroczenie nie obejmuje.
+- **Czujka czadu:** w pomieszczeniu, w którym spala się paliwo. Nie jest wymagana przy kuchence gazowej do gotowania ani przy zamkniętej komorze spalania (§ 28a ust. 4). Lokale mieszkalne użytkowane już 23 grudnia 2024 r. od 1 stycznia 2030 r.
+
+## Sprzęt
+
+Źródło: instrukcja 2030-DSR i karta produktu K5DCO, sprawdzone 9 grudnia 2026 r.
+
+- Czujka dymu Kidde 2030-DSR: żywotność 10 lat, bateria 9 V do wymiany mniej więcej co rok.
+- Czujnik czadu Kidde K5DCO: żywotność 10 lat, gwarancja 7 lat, zasilanie 2×AA.
+- 10 lat dotyczy urządzenia, nie baterii.
+
+## Decyzje właściciela
+
+| Data | Temat | Decyzja |
+|---|---|---|
+| 2026-12-09 | Podkładka magnetyczna | Tylko na wyraźne życzenie klienta, z adnotacją w protokole i podpisem. Sama taśma nigdy |
+| 2026-12-11 | Obszar | Warszawa oraz Karkonosze: Kowary, Karpacz, Szklarska Poręba, Jelenia Góra. Terminy w Karkonoszach łączone w wyjazdy |
+| 2026-12-11 | Dodatkowa czujka czadu | +149 zł z montażem |
+| 2026-12-24 | Wersja strony | W stopce, jako data aktualizacji |
+| 2026-12-24 | Etykieta w checkliście | „po wejściu ustawy w życie", nie „po wejściu ustawy" |
+| 2026-12-26 | Ustalenia | Zapisujemy je w repo, w `.claude` |
+
+## Zadania
+
+**Zrobione:** A1 zastrzeżenie o protokole, A2 podstrona o ustawie, checklista od nowa (24 grudnia 2026 r.).
+
+**Można robić bez decyzji:**
+
+- A5: blok „Kto to robi".
+- A8: najczęstsze pytania na stronie głównej.
+- A9: technika. `title` ma 82 znaki, a opis 189, czyli za dużo. Klauzula RODO ze stopki trafia do opisu w Google (zgłoszenie z 26 grudnia): `data-nosnippet`. Na `og-image.png` jest „Warszawa i okolice" zamiast Karkonoszy.
+
+**Czeka na decyzję właściciela:**
+
+- skład i cena pakietu podstawowego, w tym czujka czadu osobno,
+- dojazd w Karkonosze,
+- A3: gaśnica w ofercie,
+- A4: zdjęcia z montażu i przykładowy protokół,
+- A6: czas odpowiedzi na wycenę i przycisk WhatsApp,
+- A7: sekcja dla osób z kilkoma lokalami.
+
+**Po ogłoszeniu ustawy w Dzienniku Ustaw:** pozycja i konkretne daty na podstronie, stronie głównej i w checkliście, wszystko w jednym commicie.
