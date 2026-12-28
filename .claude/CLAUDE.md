@@ -27,11 +27,13 @@ Strona usługi „Spokojny Najem": dobór i montaż czujek dymu i czadu w mieszk
 
 ## Sprawdzone przepisy
 
-Tekst ustawy z 19 listopada 2026 r.: https://api.sejm.gov.pl/sejm/term10/processes/2865/attachment/2865_u.pdf. Prezydent podpisał ją 11 grudnia 2026 r. Na 26 grudnia nie ma jej w Dzienniku Ustaw (sprawdzone do poz. 1769).
+Ustawa z 19 listopada 2026 r.: **Dz.U. 2026 poz. 1775**, ogłoszona 23 grudnia 2026 r., https://api.sejm.gov.pl/eli/acts/DU/2026/1775/text.pdf. Prezydent podpisał ją 11 grudnia 2026 r. Strona powstała na wersji sejmowej: https://api.sejm.gov.pl/sejm/term10/processes/2865/attachment/2865_u.pdf. Porównanie z 28 grudnia: przepisy są te same, inne są tylko numery pozycji Dziennika Ustaw w odwołaniach.
 
-- **Wejście w życie:** 14 dni od ogłoszenia. Zakazy wspólnot i spółdzielni oraz strefy gmin od 1 stycznia 2028 r. (art. 8).
-- **Dotychczasowe wpisy:** gmina dostosowuje je w 4 miesiące. W tym samym terminie prowadzący najem składa projekt regulaminu (art. 6 ust. 1–2).
-- **Oświadczenie i opinia:** budynki oddane do użytkowania przed wejściem ustawy w życie, lokal w ewidencji albo zgłoszony do 1 stycznia 2029 r.: termin 1 stycznia 2030 r. (art. 6 ust. 3–4).
+Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni opóźnienia: 26 grudnia nie pokazywało jeszcze tej ustawy.
+
+- **Wejście w życie:** 7 stycznia 2027 r. (po upływie 14 dni od ogłoszenia). Zakazy wspólnot i spółdzielni oraz strefy gmin od 1 stycznia 2028 r. (art. 8).
+- **Dotychczasowe wpisy:** gmina dostosowuje je w 4 miesiące od wejścia w życie, czyli do 7 maja 2027 r. (data wyliczona). W tym samym terminie prowadzący najem składa projekt regulaminu (art. 6 ust. 1–2).
+- **Oświadczenie i opinia:** budynki oddane do użytkowania przed wejściem ustawy w życie (przed 7 stycznia 2027 r.), lokal w ewidencji albo zgłoszony do 1 stycznia 2029 r.: termin 1 stycznia 2030 r. (art. 6 ust. 3–4).
 - **Kto wydaje opinię:** osoba z art. 4 ust. 2a ustawy o ochronie przeciwpożarowej, m.in. inżynier pożarnictwa. Ustawa nie mówi o rzeczoznawcy, a uprawnienia inspektora to inny przepis (ust. 2b).
 - **Gaśnica:** ustawa wymienia ją tylko jako jeden z warunków czasowego odstępstwa od limitów liczby lokali i miejsc (art. 6 ust. 5). Nie pisz, że wymaga jej w każdym lokalu.
 - **Czujka dymu:** § 28a rozporządzenia MSWiA (zmiana: Dz.U. 2024 poz. 1716). Lokale z usługami hotelarskimi od 30 czerwca 2026 r., mieszkania użytkowane już 23 grudnia 2024 r. od 1 stycznia 2030 r. Mieszkań użytkowanych później odroczenie nie obejmuje.
@@ -75,4 +77,4 @@ Tekst ustawy z 19 listopada 2026 r.: https://api.sejm.gov.pl/sejm/term10/process
 - A6: czas odpowiedzi na wycenę i przycisk WhatsApp,
 - A7: sekcja dla osób z kilkoma lokalami.
 
-**Po ogłoszeniu ustawy w Dzienniku Ustaw:** pozycja i konkretne daty na podstronie, stronie głównej i w checkliście, wszystko w jednym commicie.
+**Najpilniejsze, bo ustawa jest już ogłoszona:** pozycja Dziennika Ustaw i konkretne daty na podstronie, stronie głównej i w checkliście, wszystko w jednym commicie. Podstrona i checklista nadal piszą, że ustawa czeka na ogłoszenie.
