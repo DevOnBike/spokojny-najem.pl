@@ -76,7 +76,7 @@
     -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
     border-bottom: 1px solid var(--line);
   }
-  .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; }
+  .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 20px; }
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; letter-spacing: .2px; color: var(--ink); text-decoration: none; }
   .brand svg { flex: none; }
   .brand span { color: var(--accent); }
@@ -86,6 +86,11 @@
     padding: 9px 16px; border: 2px solid var(--accent); border-radius: 999px; white-space: nowrap;
   }
   .top-call:hover { background: var(--accent-soft); }
+  @media (max-width: 480px) {
+    .top-inner { gap: 8px; padding: 10px 16px; }
+    .brand { font-size: 17px; gap: 7px; }
+    .top-call { font-size: 15px; padding: 8px 12px; gap: 6px; }
+  }
 
   /* ---------- pasek ogłoszenia ---------- */
   .pasek-news {
@@ -103,8 +108,8 @@
       linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
     border-bottom: 1px solid var(--line);
   }
-  .hero-inner { display: grid; grid-template-columns: 1fr; gap: 28px; padding: 52px 0 44px; align-items: center; }
-  @media (min-width: 820px) { .hero-inner { grid-template-columns: 7fr 4fr; padding: 72px 0 64px; } }
+  .hero-inner { display: grid; grid-template-columns: 1fr; gap: 28px; padding: 52px 20px 44px; align-items: center; }
+  @media (min-width: 820px) { .hero-inner { grid-template-columns: 7fr 4fr; padding: 72px 20px 64px; } }
   .eyebrow {
     display: inline-flex; align-items: center; gap: 8px;
     font-size: 14px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase;
