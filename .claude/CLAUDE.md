@@ -60,6 +60,7 @@ Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni 
 | 2026-12-24 | Etykieta w checkliście | „po wejściu ustawy w życie", nie „po wejściu ustawy" |
 | 2026-12-26 | Ustalenia | Zapisujemy je w repo, w `.claude` |
 | 2026-12-28 | Dziennik | Seria „Kamienica bez ściemy" pod `/dziennik/`, z zapowiedzią na stronie głównej. Wpisy według etapów remontu, nie według dat |
+| 2026-12-28 | Opis właściciela w dzienniku | „Inżynier oprogramowania", w trakcie remontu mieszkania. Nie pisz, że remont jest skończony ani że cała oferta jest już przetestowana u siebie |
 | 2026-12-28 | Audyt ofert | Do 3 ofert lub kosztorysów, lista ryzyk i pytań, 60 min rozmowy online: 690 zł brutto. Cena jest w odcinku #1 |
 
 ## Zadania
