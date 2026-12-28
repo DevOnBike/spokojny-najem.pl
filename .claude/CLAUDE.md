@@ -29,12 +29,14 @@ Strona usługi „Spokojny Najem": dobór i montaż czujek dymu i czadu w mieszk
 
 ## Sprawdzone przepisy
 
-Ustawa z 19 listopada 2026 r.: **Dz.U. 2026 poz. 1775**, ogłoszona 23 grudnia 2026 r., https://api.sejm.gov.pl/eli/acts/DU/2026/1775/text.pdf. Prezydent podpisał ją 11 grudnia 2026 r. Strona powstała na wersji sejmowej: https://api.sejm.gov.pl/sejm/term10/processes/2865/attachment/2865_u.pdf. Porównanie z 28 grudnia: przepisy są te same, inne są tylko numery pozycji Dziennika Ustaw w odwołaniach.
+Ustawa z 19 listopada 2026 r.: **Dz.U. 2026 poz. 1775**, ogłoszona 23 grudnia 2026 r., https://api.sejm.gov.pl/eli/acts/DU/2026/1775/text.pdf. Prezydent podpisał ją 11 grudnia 2026 r. Strona powstała na wersji sejmowej (https://api.sejm.gov.pl/sejm/term10/processes/2865/attachment/2865_u.pdf), a od 28 grudnia podaje Dziennik Ustaw. Porównanie z tego dnia: przepisy są te same, inne są tylko numery pozycji Dziennika Ustaw w odwołaniach.
 
 Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni opóźnienia: 26 grudnia nie pokazywało jeszcze tej ustawy.
 
 - **Wejście w życie:** 7 stycznia 2027 r. (po upływie 14 dni od ogłoszenia). Zakazy wspólnot i spółdzielni oraz strefy gmin od 1 stycznia 2028 r. (art. 8).
 - **Dotychczasowe wpisy:** gmina dostosowuje je w 4 miesiące od wejścia w życie, czyli do 7 maja 2027 r. (data wyliczona). W tym samym terminie prowadzący najem składa projekt regulaminu (art. 6 ust. 1–2).
+- **Kary i kontrole:** od 7 stycznia 2027 r. Na 2028 r. art. 8 odkłada tylko zakazy spółdzielni i wspólnot, strefy gmin i wykreślenie lokalu po uchwale o zakazie.
+- **Wnioski w toku:** wniosek o wpis nierozpatrzony na dzień wejścia ustawy w życie idzie według dotychczasowych przepisów (art. 7). Na stronie jeszcze tego nie ma.
 - **Oświadczenie i opinia:** budynki oddane do użytkowania przed wejściem ustawy w życie (przed 7 stycznia 2027 r.), lokal w ewidencji albo zgłoszony do 1 stycznia 2029 r.: termin 1 stycznia 2030 r. (art. 6 ust. 3–4).
 - **Kto wydaje opinię:** osoba z art. 4 ust. 2a ustawy o ochronie przeciwpożarowej, m.in. inżynier pożarnictwa. Ustawa nie mówi o rzeczoznawcy, a uprawnienia inspektora to inny przepis (ust. 2b).
 - **Gaśnica:** ustawa wymienia ją tylko jako jeden z warunków czasowego odstępstwa od limitów liczby lokali i miejsc (art. 6 ust. 5). Nie pisz, że wymaga jej w każdym lokalu.
@@ -57,15 +59,16 @@ Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni 
 | 2026-12-11 | Obszar | Warszawa oraz Karkonosze: Kowary, Karpacz, Szklarska Poręba, Jelenia Góra. Terminy w Karkonoszach łączone w wyjazdy |
 | 2026-12-11 | Dodatkowa czujka czadu | +149 zł z montażem |
 | 2026-12-24 | Wersja strony | W stopce, jako data aktualizacji |
-| 2026-12-24 | Etykieta w checkliście | „po wejściu ustawy w życie", nie „po wejściu ustawy" |
+| 2026-12-24 | Etykieta w checkliście | „po wejściu ustawy w życie", nie „po wejściu ustawy". Od 28 grudnia zamiast niej jest data: „od 7 stycznia 2027 r." |
 | 2026-12-26 | Ustalenia | Zapisujemy je w repo, w `.claude` |
 | 2026-12-28 | Dziennik | Seria „Kamienica bez ściemy" pod `/dziennik/`, z zapowiedzią na stronie głównej. Wpisy według etapów remontu, nie według dat |
 | 2026-12-28 | Opis właściciela w dzienniku | „Inżynier oprogramowania", w trakcie remontu mieszkania. Nie pisz, że remont jest skończony ani że cała oferta jest już przetestowana u siebie |
+| 2026-12-28 | Zdjęcia w odcinku #1 | Są z dnia podpisania umowy, a oględziny były w sobotę, tak jak w tekście. Nie podpisuj ich jako zdjęć z oględzin |
 | 2026-12-28 | Audyt ofert | Do 3 ofert lub kosztorysów, lista ryzyk i pytań, 60 min rozmowy online: 690 zł brutto. Cena jest w odcinku #1 |
 
 ## Zadania
 
-**Zrobione:** A1 zastrzeżenie o protokole, A2 podstrona o ustawie, checklista od nowa (24 grudnia 2026 r.).
+**Zrobione:** A1 zastrzeżenie o protokole, A2 podstrona o ustawie, checklista od nowa (24 grudnia 2026 r.), daty z Dziennika Ustaw na stronie głównej, podstronie i w checkliście (28 grudnia 2026 r.).
 
 **Można robić bez decyzji:**
 
@@ -82,4 +85,4 @@ Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni 
 - A6: czas odpowiedzi na wycenę i przycisk WhatsApp,
 - A7: sekcja dla osób z kilkoma lokalami.
 
-**Najpilniejsze, bo ustawa jest już ogłoszona:** pozycja Dziennika Ustaw i konkretne daty na podstronie, stronie głównej i w checkliście, wszystko w jednym commicie. Podstrona i checklista nadal piszą, że ustawa czeka na ogłoszenie.
+**Po 7 stycznia 2027 r.:** zamień czas przyszły na teraźniejszy tam, gdzie przepis już działa, np. „Powstanie centralny wykaz" i „trzeba będzie podawać" na stronie głównej, „lokal trafi" i „Po zmianach lokal dostanie" na podstronie.
