@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!--
+  Źródło obrazków do udostępniania (1200×630): #seria → dziennik/og.jpg, #odcinek-1 → dziennik/og-1.jpg.
+  Zrzut: chrome --headless=new --hide-scrollbars --window-size=1200,630 --screenshot=<plik.png> "file:///…/og-dziennik.html#seria"
+  Chrome kończy polecenie, zanim zapisze plik, więc poczekaj na niego. Potem zapisz wynik jako JPEG.
+  Nowy odcinek: skopiuj sekcję #odcinek-1.
+-->
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Obrazki do udostępniania: dziennik</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; font-family: "Segoe UI", system-ui, Arial, sans-serif; color: #142430; }
+  section { width: 1200px; height: 630px; display: none; background: linear-gradient(180deg, #ffffff 0%, #f3f7f5 100%); }
+  section:target { display: flex; }
+  .tekst { width: 660px; padding: 0 44px 0 76px; display: flex; flex-direction: column; justify-content: center; }
+  .marka { font-size: 30px; font-weight: 700; }
+  .marka span { color: #0b6e4f; }
+  .marka small { font-size: 30px; font-weight: 400; color: #51616f; }
+  h1 { font-size: 72px; line-height: 1.06; font-weight: 800; letter-spacing: -1.8px; margin: 28px 0 24px; }
+  h1 em { font-style: normal; color: #0b6e4f; }
+  p { font-size: 30px; line-height: 1.38; color: #51616f; }
+  img { width: 540px; height: 630px; object-fit: cover; }
+</style>
+</head>
+<body>
+  <section id="seria">
+    <div class="tekst">
+      <div class="marka">Spokojny <span>Najem</span> <small>· Dziennik</small></div>
+      <h1>Kamienica bez&nbsp;ściemy</h1>
+      <p>Dziennik zakupu i&nbsp;generalnego remontu 80&nbsp;m² w&nbsp;starej kamienicy w&nbsp;Karkonoszach</p>
+    </div>
+    <img src="../dziennik/klatka-schodowa.jpg" alt="" style="object-position: 52% 50%">
+  </section>
+  <section id="odcinek-1">
+    <div class="tekst">
+      <div class="marka">Spokojny <span>Najem</span> <small>· Dziennik</small></div>
+      <h1>Kamienica bez&nbsp;ściemy&nbsp;<em>#1</em></h1>
+      <p>Jak wybrałem mieszkanie w&nbsp;Karkonoszach (i&nbsp;jakich błędów nie popełniać)</p>
+    </div>
+    <img src="../dziennik/widok-z-balkonu.jpg" alt="" style="object-position: 57% 50%">
+  </section>
+</body>
+</html>

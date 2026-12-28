@@ -1,6 +1,6 @@
 # spokojny-najem.pl — ustalenia
 
-Strona usługi „Spokojny Najem": dobór i montaż czujek dymu i czadu w mieszkaniach na wynajem, z protokołem. Warszawa i Karkonosze. Statyczny HTML, GitHub Pages publikuje gałąź `main`.
+Strona usługi „Spokojny Najem": dobór i montaż czujek dymu i czadu w mieszkaniach na wynajem, z protokołem. Warszawa i Karkonosze. Statyczny HTML, GitHub Pages publikuje gałąź `main`. Druga część strony to `dziennik/`: seria „Kamienica bez ściemy" o zakupie i remoncie mieszkania właściciela.
 
 **Repozytorium jest publiczne.** Nie zapisuj tu marż, kosztów, podatków, analizy konkurencji, danych klientów ani prywatnych adresów e-mail. Pełna lista zadań z takimi uwagami leży poza repo, w folderze nadrzędnym (`POPRAWKI-STRON.md`).
 
@@ -9,11 +9,13 @@ Strona usługi „Spokojny Najem": dobór i montaż czujek dymu i czadu w mieszk
 - Nowe ustalenia z właścicielem dopisuj do tego pliku, z datą, w tym samym commicie co zmiana na stronie.
 - Zmiany rób na gałęzi `poprawki-2026-12`, jedno zadanie = jeden commit. Do `main` scalaj dopiero na wyraźne polecenie właściciela: to od razu zmienia żywą stronę.
 - Przed pracą zrób `git fetch` i porównaj stan z GitHubem, bo lokalna kopia bywa starsza.
-- Przy publikacji podbij „Wersja strony: RRRR.MM.DD" w stopce obu stron i `lastmod` w `sitemap.xml`.
+- Przy publikacji podbij „Wersja strony: RRRR.MM.DD" w stopce wszystkich stron i `lastmod` w `sitemap.xml`.
 - Cena na `index.html` jest w opisie `description`, w `og:description`, w danych `LocalBusiness` (dwa miejsca) i w cenniku. Jest też na obrazku `og-image.png`, a poza repo w ogłoszeniu OLX.
 - Dane `FAQPage` na podstronie o ustawie muszą być słowo w słowo takie jak widoczne pytania i odpowiedzi.
 - Pliki HTML mają kodowanie UTF-8 i końce linii CRLF.
 - `checklista.pdf` powstaje z `.claude/checklista.html`: Chrome headless z `--no-pdf-header-footer --print-to-pdf=<nowa nazwa>`. Skopiuj wynik dopiero, gdy plik kończy się na `%%EOF`, bo Chrome kończy polecenie wcześniej.
+- Nowy odcinek dziennika to osobny plik w `dziennik/` (wzór: odcinek #1), karta na liście wpisów w `dziennik/index.html`, wpis w `sitemap.xml` i obrazek z `.claude/og-dziennik.html`. Tekst właściciela wchodzi słowo w słowo, poprawiaj tylko literówki.
+- Zdjęcia: oryginały zostają poza repo. Telefon dopisuje na dole kadru adres i datę, a w pliku zapisuje GPS. Przed dodaniem wytnij ten pasek, zapisz obraz bez metadanych i sprawdź w powiększeniu, czy nie widać nazwisk, numerów domów ani tablic rejestracyjnych.
 
 ## Zasady treści
 
@@ -57,6 +59,8 @@ Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni 
 | 2026-12-24 | Wersja strony | W stopce, jako data aktualizacji |
 | 2026-12-24 | Etykieta w checkliście | „po wejściu ustawy w życie", nie „po wejściu ustawy" |
 | 2026-12-26 | Ustalenia | Zapisujemy je w repo, w `.claude` |
+| 2026-12-28 | Dziennik | Seria „Kamienica bez ściemy" pod `/dziennik/`, z zapowiedzią na stronie głównej. Wpisy według etapów remontu, nie według dat |
+| 2026-12-28 | Audyt ofert | Do 3 ofert lub kosztorysów, lista ryzyk i pytań, 60 min rozmowy online: 690 zł brutto. Cena jest w odcinku #1 |
 
 ## Zadania
 
