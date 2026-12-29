@@ -67,6 +67,7 @@ Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni 
 | 2026-12-28 | Zdjęcia w odcinku #1 | Są z dnia podpisania umowy, a oględziny były w sobotę, tak jak w tekście. Nie podpisuj ich jako zdjęć z oględzin |
 | 2026-12-28 | Audyt ofert | Do 3 ofert lub kosztorysów, lista ryzyk i pytań, 60 min rozmowy online: 690 zł brutto. Cena jest w odcinkach #1 i #2 |
 | 2026-12-29 | Odcinek #2 | Rozstanie z projektantką wnętrz. Adres, `title` i opis podał właściciel. Bez nazwiska i nazwy firmy projektantki |
+| 2026-12-29 | Zdjęcie w odcinku #2 | Wskazane przez właściciela, z 4 lipca 2026 r. Dlatego podpis mówi „z początku lipca" |
 | 2026-12-29 | Wyrównanie tekstu w dzienniku | Do obu krawędzi. Wyjątek z powodów technicznych: na telefonie (poniżej 720 px) do lewej, bo Chrome nie dzieli polskich słów |
 
 ## Zadania
@@ -81,7 +82,7 @@ Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni 
 
 **Czeka na decyzję właściciela:**
 
-- odcinek #2: zdjęcie po wyburzeniach (`TODO` w pliku) i zapowiedzi z odcinka #1, których #2 nie spełnia (małe drzwi, odebranie kluczy); rozwiązania zagadki nie zapisuj w repo,
+- odcinek #2: zapowiedzi z odcinka #1, których #2 nie spełnia (małe drzwi, odebranie kluczy); rozwiązania zagadki nie zapisuj w repo,
 - skład i cena pakietu podstawowego, w tym czujka czadu osobno,
 - dojazd w Karkonosze,
 - A3: gaśnica w ofercie,
