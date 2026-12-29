@@ -14,7 +14,8 @@ Strona usługi „Spokojny Najem": dobór i montaż czujek dymu i czadu w mieszk
 - Dane `FAQPage` na podstronie o ustawie muszą być słowo w słowo takie jak widoczne pytania i odpowiedzi.
 - Pliki HTML mają kodowanie UTF-8 i końce linii CRLF.
 - `checklista.pdf` powstaje z `.claude/checklista.html`: Chrome headless z `--no-pdf-header-footer --print-to-pdf=<nowa nazwa>`. Skopiuj wynik dopiero, gdy plik kończy się na `%%EOF`, bo Chrome kończy polecenie wcześniej.
-- Nowy odcinek dziennika to osobny plik w `dziennik/` (wzór: odcinek #1), karta na liście wpisów w `dziennik/index.html`, wpis w `sitemap.xml` i obrazek z `.claude/og-dziennik.html`. Tekst właściciela wchodzi słowo w słowo, poprawiaj tylko literówki.
+- Nowy odcinek dziennika to osobny plik w `dziennik/` (wzór: odcinek #1), karta na liście wpisów w `dziennik/index.html`, wpis w `sitemap.xml` i obrazek z `.claude/og-dziennik.html`. Tekst właściciela wchodzi słowo w słowo, poprawiaj tylko literówki. W poprzednim odcinku dodaj link do nowego.
+- Od odcinka #2 adresy są bez `.html`: plik ma rozszerzenie, a linki, `canonical` i `sitemap.xml` nie. GitHub Pages sam znajduje plik, ale zwykłe `python -m http.server` już nie, więc lokalny podgląd musi dopisywać `.html`.
 - Zdjęcia: oryginały zostają poza repo. Telefon dopisuje na dole kadru adres i datę, a w pliku zapisuje GPS. Przed dodaniem wytnij ten pasek, zapisz obraz bez metadanych i sprawdź w powiększeniu, czy nie widać nazwisk, numerów domów ani tablic rejestracyjnych.
 
 ## Zasady treści
@@ -64,7 +65,8 @@ Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni 
 | 2026-12-28 | Dziennik | Seria „Kamienica bez ściemy" pod `/dziennik/`, z zapowiedzią na stronie głównej. Wpisy według etapów remontu, nie według dat |
 | 2026-12-28 | Opis właściciela w dzienniku | „Inżynier oprogramowania", w trakcie remontu mieszkania. Nie pisz, że remont jest skończony ani że cała oferta jest już przetestowana u siebie |
 | 2026-12-28 | Zdjęcia w odcinku #1 | Są z dnia podpisania umowy, a oględziny były w sobotę, tak jak w tekście. Nie podpisuj ich jako zdjęć z oględzin |
-| 2026-12-28 | Audyt ofert | Do 3 ofert lub kosztorysów, lista ryzyk i pytań, 60 min rozmowy online: 690 zł brutto. Cena jest w odcinku #1 |
+| 2026-12-28 | Audyt ofert | Do 3 ofert lub kosztorysów, lista ryzyk i pytań, 60 min rozmowy online: 690 zł brutto. Cena jest w odcinkach #1 i #2 |
+| 2026-12-29 | Odcinek #2 | Rozstanie z projektantką wnętrz. Adres, `title` i opis podał właściciel. Bez nazwiska i nazwy firmy projektantki |
 
 ## Zadania
 
@@ -78,6 +80,7 @@ Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni 
 
 **Czeka na decyzję właściciela:**
 
+- odcinek #2: zdjęcie po wyburzeniach (`TODO` w pliku) i zapowiedzi z odcinka #1, których #2 nie spełnia (małe drzwi, odebranie kluczy); rozwiązania zagadki nie zapisuj w repo,
 - skład i cena pakietu podstawowego, w tym czujka czadu osobno,
 - dojazd w Karkonosze,
 - A3: gaśnica w ofercie,
