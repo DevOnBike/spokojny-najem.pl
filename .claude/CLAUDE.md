@@ -69,6 +69,7 @@ Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni 
 | 2026-12-29 | Odcinek #2 | Rozstanie z projektantką wnętrz. Adres, `title` i opis podał właściciel. Bez nazwiska i nazwy firmy projektantki |
 | 2026-12-29 | Zdjęcie w odcinku #2 | Wskazane przez właściciela, z 4 lipca 2026 r. Dlatego podpis mówi „z początku lipca" |
 | 2026-12-29 | Zapowiedzi w odcinku #1 | Zapowiedź mówi o projektantce wnętrz, bo o niej jest #2. Zagadka małych drzwi: „w jednym z kolejnych odcinków". Rozwiązania nie zapisuj w repo ani na stronie, dopóki nie poda go właściciel |
+| 2026-12-29 | Podpis pod tytułem odcinka | Tylko data i czas czytania, bez imienia i nazwiska. Autor zostaje w danych dla Google (`author`) |
 | 2026-12-29 | Wyrównanie tekstu w dzienniku | Do obu krawędzi. Wyjątek z powodów technicznych: na telefonie (poniżej 720 px) do lewej, bo Chrome nie dzieli polskich słów |
 
 ## Zadania
