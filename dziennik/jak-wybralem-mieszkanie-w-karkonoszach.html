@@ -182,6 +182,11 @@
   .nb { white-space: nowrap; }
   a.eyebrow { text-decoration: none; }
   a.eyebrow:hover { background: #d3e8de; }
+  /* Tekst do obu krawędzi od szerokości tabletu. Na telefonie do lewej: Chrome nie dzieli polskich słów i robią się dziury. */
+  @media (min-width: 720px) {
+    .tresc p, .tresc li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+    .tresc .zakres, .tresc .etap, .tresc .meta, .tresc .dwie li, .tresc ol.steps:not(.ciag) strong { text-align: left; }
+  }
 </style>
 </head>
 <body>
