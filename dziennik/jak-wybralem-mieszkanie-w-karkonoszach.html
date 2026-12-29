@@ -150,6 +150,7 @@
   .card.oferta { border: 2px solid var(--accent); padding: 26px 24px; margin: 0; scroll-margin-top: 84px; }
   .oferta h2 { margin-top: 0; }
   .oferta .zakres { font-size: 19px; font-weight: 700; line-height: 1.5; }
+  .oferta .zastrzezenie { font-size: 16px; line-height: 1.55; padding-left: 14px; border-left: 3px solid var(--accent); }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 10px;
     padding: 15px 24px; border-radius: 12px; text-decoration: none; text-align: center; line-height: 1.35;
@@ -185,7 +186,7 @@
   /* Tekst do obu krawędzi od szerokości tabletu. Na telefonie do lewej: Chrome nie dzieli polskich słów i robią się dziury. */
   @media (min-width: 720px) {
     .tresc p, .tresc li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
-    .tresc .zakres, .tresc .etap, .tresc .meta, .tresc .dwie li, .tresc ol.steps:not(.ciag) strong { text-align: left; }
+    .tresc .zakres, .tresc .zastrzezenie, .tresc .etap, .tresc .meta, .tresc .dwie li, .tresc ol.steps:not(.ciag) strong { text-align: left; }
   }
 </style>
 </head>
@@ -283,6 +284,7 @@
         <h2>Przeglądasz oferty kamienic w&nbsp;Karkonoszach albo masz już pierwsze kosztorysy od ekip?</h2>
         <p>Nie jestem pośrednikiem ani inspektorem budowlanym — jestem inżynierem oprogramowania, który na własnej skórze i za własne pieniądze przechodzi zakup i generalny remont mieszkania w starej kamienicy. Jeśli chcesz, żebym był tą drugą parą chłodnych oczu przed wyjazdem w góry albo wpłatą pierwszej zaliczki:</p>
         <p class="zakres">Audyt do 3 ofert lub kosztorysów + lista ryzyk i pytań + 60&nbsp;min rozmowy online — 690&nbsp;zł brutto.</p>
+        <p class="zastrzezenie"><strong>Ważne:</strong> audyt to praktyczna konsultacja inwestorska, a nie porada prawna ani opinia uprawnionego projektanta czy inspektora budowlanego.</p>
         <div class="cta">
           <a class="btn primary" href="tel:+48512290356">Zadzwoń: 512 290 356</a>
           <a class="btn ghost" href="mailto:kontakt@spokojny-najem.pl?subject=Audyt%20ofert"><span>Napisz: <span class="nb">kontakt@spokojny-najem.pl</span></span></a>

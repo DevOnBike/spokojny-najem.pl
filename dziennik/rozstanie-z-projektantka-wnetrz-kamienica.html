@@ -153,6 +153,7 @@
   .card.oferta { border: 2px solid var(--accent); padding: 26px 24px; margin: 0; scroll-margin-top: 84px; }
   .oferta h2 { margin-top: 0; }
   .oferta .zakres { font-size: 19px; font-weight: 700; line-height: 1.5; }
+  .oferta .zastrzezenie { font-size: 16px; line-height: 1.55; padding-left: 14px; border-left: 3px solid var(--accent); }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 10px;
     padding: 15px 24px; border-radius: 12px; text-decoration: none; text-align: center; line-height: 1.35;
@@ -188,7 +189,7 @@
   /* Tekst do obu krawędzi od szerokości tabletu. Na telefonie do lewej: Chrome nie dzieli polskich słów i robią się dziury. */
   @media (min-width: 720px) {
     .tresc p, .tresc li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
-    .tresc .zakres, .tresc .etap, .tresc .meta, .tresc .dwie li, .tresc ol.steps:not(.ciag) strong { text-align: left; }
+    .tresc .zakres, .tresc .zastrzezenie, .tresc .etap, .tresc .meta, .tresc .dwie li, .tresc ol.steps:not(.ciag) strong { text-align: left; }
   }
 </style>
 </head>
@@ -247,7 +248,7 @@
           <li><strong>Balkon i okna</strong> zabezpieczone z myślą o dzieciach.</li>
         </ol>
       </div>
-      <p>Nie dogadaliśmy się, więc po pierwszym etapie rozstaliśmy się polubownie.</p>
+      <p>Szybko okazało się, że mamy zupełnie inne założenia co do tego, jak taki remont powinien wyglądać: jak rozlicza się prace, skąd biorą się meble i jak często inwestor bywa na budowie. Rozjechaliśmy się w podstawach, więc po pierwszym etapie rozstaliśmy się polubownie.</p>
       <p>Wiem — powiecie, że to rynkowy standard, iż projektanci polecają produkty i ekipy, z którymi na co dzień współpracują. Rozumiem to. Krew burzy mi dopiero moment, w którym mam poczucie, że moje potrzeby i budżet schodzą na drugi plan.</p>
       <h2 id="rachunek-sumienia">Rachunek sumienia: czy było warto?</h2>
       <p>Czy samo obmierzenie lokalu, rzut pokoi z nowymi wymiarami i czarno-białe widoki 3D z meblami są warte kilku tysięcy złotych? Dla mnie — nie.</p>
@@ -271,6 +272,7 @@
         <h2>Masz już na&nbsp;stole umowę od projektanta albo pierwsze wyceny od ekip remontowych?</h2>
         <p>Nie jestem architektem ani inspektorem budowlanym — jestem inżynierem oprogramowania, który na własnej skórze i za własne pieniądze przechodzi zakup i generalny remont mieszkania w starej kamienicy. Jeśli chcesz, żebym chłodnym okiem przejrzał Twoje oferty, zakres prac lub kosztorysy przed wpłatą pierwszej zaliczki:</p>
         <p class="zakres">Audyt do 3 ofert lub kosztorysów + lista ryzyk i pytań + 60&nbsp;min rozmowy online — 690&nbsp;zł brutto.</p>
+        <p class="zastrzezenie"><strong>Ważne:</strong> audyt to praktyczna konsultacja inwestorska, a nie porada prawna ani opinia uprawnionego projektanta czy inspektora budowlanego.</p>
         <div class="cta">
           <a class="btn primary" href="tel:+48512290356">Zadzwoń: 512 290 356</a>
           <a class="btn ghost" href="mailto:kontakt@spokojny-najem.pl?subject=Audyt%20ofert"><span>Napisz: <span class="nb">kontakt@spokojny-najem.pl</span></span></a>
