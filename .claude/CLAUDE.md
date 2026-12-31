@@ -9,7 +9,8 @@ Strona usługi „Spokojny Najem": dobór i montaż czujek dymu i czadu w mieszk
 - Nowe ustalenia z właścicielem dopisuj do tego pliku, z datą, w tym samym commicie co zmiana na stronie.
 - Zmiany rób na gałęzi `poprawki-2026-12`, jedno zadanie = jeden commit. Do `main` scalaj dopiero na wyraźne polecenie właściciela: to od razu zmienia żywą stronę.
 - Przed pracą zrób `git fetch` i porównaj stan z GitHubem, bo lokalna kopia bywa starsza.
-- Przy publikacji podbij „Wersja strony: RRRR.MM.DD" w stopce wszystkich stron i `lastmod` w `sitemap.xml`.
+- Przy publikacji podbij „Wersja strony: RRRR.MM.DD" w stopce wszystkich stron. `lastmod` w `sitemap.xml` zmieniaj tylko tam, gdzie zmieniła się treść, nie sama stopka (uwaga właściciela z 31 grudnia 2026 r.). Na stronach z `dateModified` obie daty mają być takie same.
+- Adres w `sitemap.xml` musi być taki sam jak `canonical`. GitHub Pages podaje każdą stronę z `.html` i bez, a przekierowań 301 ani własnych nagłówków nie da się w nim ustawić. Dlatego #1 i podstrona o ustawie zostają z `.html`.
 - Cena na `index.html` jest w opisie `description`, w `og:description`, w danych `LocalBusiness` (dwa miejsca) i w cenniku. Jest też na obrazku `og-image.png`, a poza repo w ogłoszeniu OLX.
 - Dane `FAQPage` na podstronie o ustawie muszą być słowo w słowo takie jak widoczne pytania i odpowiedzi.
 - Pliki HTML mają kodowanie UTF-8 i końce linii CRLF.
