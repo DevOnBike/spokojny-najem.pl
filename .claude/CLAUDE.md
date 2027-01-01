@@ -66,7 +66,7 @@ Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni 
 | 2026-12-28 | Dziennik | Seria „Kamienica bez ściemy" pod `/dziennik/`, z zapowiedzią na stronie głównej. Wpisy według etapów remontu, nie według dat |
 | 2026-12-28 | Opis właściciela w dzienniku | „Inżynier oprogramowania", w trakcie remontu mieszkania. Nie pisz, że remont jest skończony ani że cała oferta jest już przetestowana u siebie |
 | 2026-12-28 | Zdjęcia w odcinku #1 | Są z dnia podpisania umowy, a oględziny były w sobotę, tak jak w tekście. Nie podpisuj ich jako zdjęć z oględzin |
-| 2026-12-28 | Audyt ofert | Do 3 ofert lub kosztorysów, lista ryzyk i pytań, 60 min rozmowy online: 690 zł brutto. Cena jest w odcinkach #1, #2 i #3. Pod ceną zawsze stoi zastrzeżenie: „audyt to praktyczna konsultacja inwestorska, a nie porada prawna ani opinia uprawnionego projektanta czy inspektora budowlanego" |
+| 2026-12-28 | Audyt ofert | Do 3 ofert lub kosztorysów, lista ryzyk i pytań, 60 min rozmowy online: 690 zł brutto. Cena jest w odcinkach od #1 do #4. Pod ceną zawsze stoi zastrzeżenie: „audyt to praktyczna konsultacja inwestorska, a nie porada prawna ani opinia uprawnionego projektanta czy inspektora budowlanego" |
 | 2026-12-29 | Odcinek #2 | Rozstanie z projektantką wnętrz. Adres, `title` i opis podał właściciel. Bez nazwiska i nazwy firmy projektantki |
 | 2026-12-29 | Zdjęcie w odcinku #2 | Wskazane przez właściciela, z 4 lipca 2026 r. Dlatego podpis mówi „z początku lipca" |
 | 2026-12-29 | Jak piszemy o wykonawcach | O własnych oczekiwaniach, kosztach i wnioskach właściciela. Bez relacji z rozmów, cytatów, domysłów i szczegółów, po których można rozpoznać osobę. Można napisać, w czym się różniliśmy, bez opisywania warunków drugiej strony |
@@ -77,6 +77,8 @@ Nowe akty sprawdzaj na https://dziennikustaw.gov.pl. API Sejmu miało kilka dni 
 | 2026-12-31 | Odcinek #3 | Rozbiórka i pierwsza ekipa. Tytuł i podpis zdjęcia podał właściciel, tekst łączy jego dwie wersje. Bez nazwy i nazwisk ekipy. Zdjęcie to inny kadr ujęcia z odcinka #2 |
 | 2026-12-31 | Zapowiedź odcinka #4 | Przegląd prac ekipy i lista poprawek. Zapowiedź w #2 mówi teraz o ekipie, bo o niej jest #3 |
 | 2026-12-31 | Ton dziennika | Luźny, jak w #1 i #2, nie sztywny. Żarty i słownictwo właściciela zostają |
+| 2027-01-01 | Odcinek #4 | Audyt po ekipie: podłoga, elektryka, okna. Adres, `title`, opis i tekst podał właściciel. Tylko fakty i własne wnioski. Powody znikania ekip opisane ogólnie, oczami inwestora |
+| 2027-01-01 | Zapowiedź odcinka #5 | Rozbiórka „nowej” podłogi i zrobienie jej od nowa |
 
 ## Zadania
 
